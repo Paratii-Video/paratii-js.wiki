@@ -1,3 +1,5 @@
+![](https://i.imgur.com/I68Crkb.png)
+
 ### 👋 Welcome to the paratii-js wiki!
 
 Below are some simple ideas for hacks:
