@@ -10,12 +10,15 @@ Below are some simple ideas for hacks:
 - _Third step would be_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
 
 #### 2. Anti-FOMO Telegram (?) Bot
+
 A bot hooked to a server with a Paratii index that notifies you whenever a video you point to has passed 10, 100, 1000 views, and so forth.
 
 #### 3. Youtube Mirror Bot
+
 A chat-based bot that gets a YT link, gives you back a Paratii link, and allows you to directly send this link to contacts (in your FB or Telegram friend list).
 
 #### 4. Easy "record your desktop and save"
+
 Maybe a desktop or mobile app you just (1) double click the icon; get a play / pause button; record something you do; go back to the icon, pause; simple quicktime-style video trimming; push "upload"; the app stays loading (does all the loop); give you a playable URL for the video on the portal.
 
 ### 📲 With Toshi
@@ -28,7 +31,7 @@ See: https://developers.toshi.org/docs/webview-dapps#section-linking-to-webview-
 Make a bot that can be asked for recommendations; asks back which kind of recommendation; gets the input and matches it with **tags** (requires functional tags) on the Paratii index; offers a recommendation or two with their links.
 
 #### 7. Toshi Tipping Bot
-Assuming we have a playable player in Toshi, one could make a bot for directly tipping the identity associated with the owner of a given video. I install the bot, and then, whenever I see a Paratii video in Toshi, I can say @bot tip this video with 0.01 ETH, and the bot will get my money, make an escrow account for the guy on the other side, and then... wouldn't be able to send the money 'cause the destinatary address is in our testnet. Would it be possible to (1) have us in the middle sending a notification to this guy somehow (portal or email) and asking him to register in Toshi and create a wallet and somehow prove he's the original owner (signing something to the bot with the original pv key - can be very tricky w/ desktop vs. mobile), so he can claim his money in the app?
+Assuming we have a playable player in Toshi, one could make a bot for directly tipping the identity associated with the owner of a given video. I install the bot, and then, whenever I see a Paratii video in Toshi, I can say @bot tip this video with 0.01 ETH, and the bot will get my money, -make an escrow account for the guy on the other side, and then... wouldn't be able to send the money 'cause the destinatary address is in our testnet. Would it be possible to (1) have us in the middle sending a notification to this guy somehow (portal or email) and asking him to register in Toshi and create a wallet and somehow prove he's the original owner (signing something to the bot with the original pv key - can be very tricky w/ desktop vs. mobile), so he can claim his money in the app?- *your testnet address will also work on the main net*
 
 #### 8. Toshi Poolstaker
 A bot through which I can pick a video, send a link of it to multiple contacts (the bot does the sending), and then the guys can respond to the bot if they want to stake on that video with me (give it a leap of faith, a bet, a pump, however you name it). The "friends" move funds from their wallet into the bot's wallet, which also gets funds from the original "video sender", and stakes all together, through his address, on the video. The idea is that it'd be able to redistribute earnings periodically, through Toshi (bot collects and does the divisions), or by creating a Paratii account for each user, sending them somehow, and telling them to secure it.
