@@ -47,7 +47,9 @@ A way for watching new videos registered on chain and searching for patterns in 
 
 ### ... more ideas....
 
-#### 11. Create a (simple) network visualizer for our ipfs network (showing peers, download speed, etc) that we can integrate in our player. You can use the IPFS library here, which is avaiable at `paratii.ipfs.start()` [need to document this]
+#### 11. Create a (simple) network visualizer for our ipfs network (showing peers, download speed, etc). 
+This would be a widget that  we can integrate in our player. You can use the IPFS library here, which is avaiable at `paratii.ipfs.start()` [need to document this]
 
-#### 12. Create a "donate" widget for our player (we can use `paratii.eth.transfer()` function for that). 
+#### 12. Create a "donate" widget for our player 
+(we can use `paratii.eth.transfer()` function for that). 
 
