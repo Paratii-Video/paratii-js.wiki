@@ -37,7 +37,14 @@ A bot through which I can pick a video, send a link of it to multiple contacts (
 ### 💭 Less specific
 
 #### 9. Make an alternative interface for challenging in the propose-challeng mechanism
-Bot-based? Some subtle UI? A web-interface just for this?
+Bot-based? Some subtle UI? A web-interface just for this? 
 
 #### 10. Decentralized object detection on videos
 A way for watching new videos registered on chain and searching for patterns in order to aggregate them in tags/lists.
+
+### ... more ideas....
+
+#### 11. Create a (simple) network visualizer for our ipfs network (showing peers, download speed, etc) that we can integrate in our player. You can use the IPFS library here, which is avaiable at `paratii.ipfs.start()` [need to document this]
+
+#### 12. Create a "donate" widget for our player (we can use `paratii.eth.transfer()` function for that). 
+
