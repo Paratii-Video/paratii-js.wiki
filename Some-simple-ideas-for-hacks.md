@@ -64,7 +64,7 @@ A bot through which I can pick a video, send a link of it to multiple contacts (
 
 💡 **Hint**: See the TCR / staking documentation here: https://docs.paratii.video/ParatiiEthTcr.html 
 
-### 💭 Less specific
+## 💭 Less specific
 
 ### 10. Make an alternative interface for challenging in the propose-challeng mechanism
 Bot-based? Some subtle UI? Voice commands (https://github.com/clappr/clappr-speech-control-plugin)? A web-interface just for this? 
