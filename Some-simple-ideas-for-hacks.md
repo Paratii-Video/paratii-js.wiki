@@ -12,7 +12,7 @@ The goal is to create some code to download a video from youtube and upload it t
 - _bonus points for_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
 - _bonus points for_: doing the same with vimeo
 
-Hint: Using `paratii-js`, after you have downloaded the `.mp4` file from youtube, you can use `paratii.vids.uploadAndTrancode(filePath)` to get the transcoded file, and `paratii.vids.create({ ipfsHash: hashOfTranscodedFile, title: 'Title from youtube'}) to register the file in paratii. This will return an `id`, which you can play on `https://portal.paratii.video/play/{:id}`
+**Hint:** After you have downloaded the `.mp4` file from youtube, you can use `paratii.vids.uploadAndTrancode(filePath)` to get the transcoded file, and `paratii.vids.create({ ipfsHash: hashOfTranscodedFile, title: 'Title from youtube'}) to register the file in paratii. This will return an `id`, which you can play on `https://portal.paratii.video/play/{:id}`
 
 * https://docs.paratii.video/ParatiiCoreVids.html#uploadAndTranscode__anchor
 * https://docs.paratii.video/ParatiiCoreVids.html#create__anchor
@@ -25,9 +25,15 @@ A bot hooked to a server with a Paratii index that notifies you whenever a video
 
 A chat-based bot that gets a YT link, gives you back a Paratii link, and allows you to directly send this link to contacts (in your FB or Telegram friend list).
 
+**hint:** use `paratii.vids.get(videoId)` to get information about the video, including its views.
+
+* https://docs.paratii.video/ParatiiCoreVids.html#get__anchor
+
 #### 4. "Donate widget" for the player
+
 Create a "donate" widget for our player 
-(we can use `paratii.eth.transfer()` function for that). 
+
+**hint:**  use `paratii.eth.transfer()` function for transferring PTI or ETH
 
 #### 5. Easy "record your desktop and save"
 
