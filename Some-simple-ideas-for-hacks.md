@@ -5,9 +5,17 @@
 Below are some simple ideas for hacks:
 
 #### 1. Youtube Exodus
-- A web-based (React could more easily reuse some of our FE stuff?) interface where you can paste a link of a YT video, get boxes to edit metadata if you will, or just go with straightforward mirroring, and get a link for this video on Paratii.
-- _Second step would be_: to be able to paste the link of a channel, and get all (up to 5) video links by mail to you after the work is done.
-- _Third step would be_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
+
+The goal is to create some code to download a video from youtube and upload it to Paratii.
+- A web-based interface where you can paste a link of a YT video, get boxes to edit metadata if you will, or just go with straightforward mirroring, and get a link for this video on Paratii.
+- _nice extra would be_: to be able to paste the link of a channel, and get all (up to 5) video links by mail to you after the work is done.
+- _bonus points for_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
+- _bonus points for_: doing the same with vimeo
+
+Hint: Using `paratii-js`, after you have downloaded the `.mp4` file from youtube, you can use `paratii.vids.uploadAndTrancode(filePath)` to get the transcoded file, and `paratii.vids.create({ ipfsHash: hashOfTranscodedFile, title: 'Title from youtube'}) to register the file in paratii. This will return an `id`, which you can play on `https://portal.paratii.video/play/{:id}`
+
+* https://docs.paratii.video/ParatiiCoreVids.html#uploadAndTranscode__anchor
+* https://docs.paratii.video/ParatiiCoreVids.html#create__anchor
 
 #### 2. Anti-FOMO Telegram (?) Bot
 
