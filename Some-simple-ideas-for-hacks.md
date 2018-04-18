@@ -6,8 +6,7 @@ Below are some simple ideas for hacks:
 
 ### 1. Youtube Exodus
 
-The goal is to create some code to download a video from the Big Tube and upload it to Paratii 😶.
-- A web-based interface where you can paste a link of a YT video, get boxes to edit metadata if you will, or just go with straightforward mirroring, and get a link for this video on Paratii.
+The goal is to create some code to download a video from the Big Tube and upload it to Paratii 😶. This can become a web-based interface where you can paste a link of a YT video, get boxes to edit metadata if you will, or just go with straightforward mirroring, and get a link for this video on Paratii.
 - 1⃣ _Nice extra would be_: to be able to paste the link of a channel, and get all (up to 5) video links by mail to you after the work is done.
 - 🔟 _Bonus points for_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
 - 💯 _Bonus points for_: doing the same with Vimeo.
