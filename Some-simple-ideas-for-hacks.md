@@ -21,13 +21,15 @@ The goal is to create some code to download a video from youtube and upload it t
 
 A bot hooked to a server with a Paratii index that notifies you whenever a video you point to has passed 10, 100, 1000 views, and so forth.
 
+**hint:** use `paratii.vids.get(videoId)` to get information about the video, including its views.
+
+* https://docs.paratii.video/ParatiiCoreVids.html#get__anchor
+
 #### 3. Youtube Mirror Bot
 
 A chat-based bot that gets a YT link, gives you back a Paratii link, and allows you to directly send this link to contacts (in your FB or Telegram friend list).
 
-**hint:** use `paratii.vids.get(videoId)` to get information about the video, including its views.
-
-* https://docs.paratii.video/ParatiiCoreVids.html#get__anchor
+**hint:** see point 1
 
 #### 4. "Donate widget" for the player
 
@@ -39,17 +41,31 @@ Create a "donate" widget for our player
 
 Maybe a desktop or mobile app you just (1) double click the icon; get a play / pause button; record something you do; go back to the icon, pause; simple quicktime-style video trimming; push "upload"; the app stays loading (does all the loop); give you a playable URL for the video on the portal.
 
+**hint:** use `paratii.vids.uploadAndTranscode` 
+
+* https://docs.paratii.video/ParatiiCoreVids.html#uploadAndTranscode__anchor
+
+
 ### 📲 With Toshi
+
 _There's under [30 dApps in Toshi as for March-April 2018](https://blog.toshi.org/presenting-the-all-new-toshi-%C3%B0app-browsing-experience-566c6d01dce4). One can build a JS bot on top of their SDK and piggyback on an "out-of-the-box" Ethereum (Parity) backend. See ["SOFA" protocol](https://www.sofaprotocol.org)._
 
 #### 6. Make the Paratii player playable inside Toshi with WebView
+
 See: https://developers.toshi.org/docs/webview-dapps#section-linking-to-webview-from-a-toshi-app-chat
+
+**hint:** our web player is developed as part of the portal https://github.com/Paratii-Video/paratii-portal, which is based on a clappr plugin developed here: https://github.com/Paratii-Video/paratii-mediaplayer
 
 #### 7. Toshi Paratii recommender
 Make a bot that can be asked for recommendations; asks back which kind of recommendation; gets the input and matches it with **tags** (requires functional tags) on the Paratii index; offers a recommendation or two with their links.
 
+**hint:** we have no tags yet as part of paratii-js :-(
+
 #### 8. Toshi Tipping Bot
-Assuming we have a playable player in Toshi, one could make a bot for directly tipping the identity associated with the owner of a given video. I install the bot, and then, whenever I see a Paratii video in Toshi, I can say @bot tip this video with 0.01 ETH, and the bot will get my money, -make an escrow account for the guy on the other side, and then... wouldn't be able to send the money 'cause the destinatary address is in our testnet. Would it be possible to (1) have us in the middle sending a notification to this guy somehow (portal or email) and asking him to register in Toshi and create a wallet and somehow prove he's the original owner (signing something to the bot with the original pv key - can be very tricky w/ desktop vs. mobile), so he can claim his money in the app?- *your testnet address will also work on the main net*
+Assuming we have a playable player in Toshi, one could make a bot for directly tipping the identity associated with the owner of a given video. I install the bot, and then, whenever I see a Paratii video in Toshi, I can say @bot tip this video with 0.01 ETH, and the bot will get my money.
+
+**hint** you can use `paratii.vids.get` to get the owner of the video, and `paratii.eth.transfer` (or the native Toshi functions) to do the actual transfer.
+
 
 #### 9. Toshi Poolstaker
 A bot through which I can pick a video, send a link of it to multiple contacts (the bot does the sending), and then the guys can respond to the bot if they want to stake on that video with me (give it a leap of faith, a bet, a pump, however you name it). The "friends" move funds from their wallet into the bot's wallet, which also gets funds from the original "video sender", and stakes all together, through his address, on the video. The idea is that it'd be able to redistribute earnings periodically, through Toshi (bot collects and does the divisions), or by creating a Paratii account for each user, sending them somehow, and telling them to secure it.
@@ -65,8 +81,13 @@ A way for watching new videos registered on chain and searching for patterns in 
 
 #### 12. Network visualiser
 Create a (simple) network visualizer for our ipfs network (showing peers, download speeds, etc). 
-Ideally this is a widget that we can integrate in the player (may be something standalone too). You can use the IPFS library here, which is avaiable at `paratii.ipfs.start()` [need to document this]
+Ideally this is a widget that we can integrate in the player (may be something standalone too). 
+
+You can use the API of `ipfs-js` to get various statistics. The IPFS object is available via the paratii-js library:
+
+     ipfsjs = await paratii.ipfs.start()
+
+The IPFS API is documented here: https://github.com/ipfs/js-ipfs-api#api
 
 
-### ... more ideas....
 
