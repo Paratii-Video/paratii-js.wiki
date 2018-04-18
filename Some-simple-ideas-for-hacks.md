@@ -69,7 +69,8 @@ Assuming we have a playable player in Toshi, one could make a bot for directly t
 
 #### 9. Toshi Poolstaker
 A bot through which I can pick a video, send a link of it to multiple contacts (the bot does the sending), and then the guys can respond to the bot if they want to stake on that video with me (give it a leap of faith, a bet, a pump, however you name it). The "friends" move funds from their wallet into the bot's wallet, which also gets funds from the original "video sender", and stakes all together, through his address, on the video. The idea is that it'd be able to redistribute earnings periodically, through Toshi (bot collects and does the divisions), or by creating a Paratii account for each user, sending them somehow, and telling them to secure it.
-(At our current state, this would be very theoretical and wouldn't work the full loop, but could make for an interesting demo. Presumes staking and **unstaking** are present in the lib, at least).
+
+**hint** https://docs.paratii.video/ParatiiEthTcr.html
 
 ### 💭 Less specific
 
