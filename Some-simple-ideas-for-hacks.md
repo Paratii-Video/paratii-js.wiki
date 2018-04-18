@@ -1,4 +1,4 @@
-![](https://i.imgur.com/I68Crkb.png)
+![](https://i.imgur.com/KaSMhrx.png)
 
 ### 👋 Welcome to the paratii-js wiki!
 
