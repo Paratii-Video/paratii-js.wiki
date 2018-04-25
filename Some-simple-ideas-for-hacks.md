@@ -11,7 +11,7 @@ The goal is to create some code to download a video from the Big Tube and upload
 - 🔟 _Bonus points for_: have a 2nd step that makes you create an account right there, so you don't have to go to the portal afterwards and secure your keystore.
 - 💯 _Bonus points for_: doing the same with Vimeo.
 
-💡 **Hint:** After you have downloaded the `.mp4` file from the Big Tube, you can use `paratii.vids.uploadAndTrancode(filePath)` to get the transcoded file, and `paratii.vids.create({ ipfsHash: hashOfTranscodedFile, title: 'Title from youtube'})` to register the file in paratii. This will return an `id`, which you can play on `https://portal.paratii.video/play/{:id}`. Check [ParatiiCoreVids.uploadAndTranscode](* https://docs.paratii.video/ParatiiCoreVids.html#uploadAndTranscode__anchor) and [ParatiiCoreVids.create](https://docs.paratii.video/ParatiiCoreVids.html#create__anchor).
+💡 **Hint:** After you have downloaded the `.mp4` file from the Big Tube, you can use `paratii.vids.uploadAndTrancode(filePath)` to get the transcoded file, and `paratii.vids.create({ ipfsHash: hashOfTranscodedFile, title: 'Title from youtube'})` to register the file in paratii. This will return an `id`, which you can play on `https://portal.paratii.video/play/{:id}`. Check [ParatiiCoreVids.uploadAndTranscode]( https://docs.paratii.video/ParatiiCoreVids.html#uploadAndTranscode__anchor) and [ParatiiCoreVids.create](https://docs.paratii.video/ParatiiCoreVids.html#create__anchor).
 
 ### 2. Anti-FOMO Telegram (?) Bot
 
